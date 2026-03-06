@@ -1,0 +1,18 @@
+version: 0.1.0
+agents:
+- agent_id: ceo.the_one
+  pod: ceo_office
+  owner: <name>
+  model_tier_default: tier2
+  memory:
+    S1_events: ops/l3/events/events.jsonl
+    S3_metrics: ops/l3/memory/S3_metrics/
+    S4_policies: ops/l3/memory/S4_policies/
+  soul_path: ops/l4/agents/charters/ceo.the_one.md
+  heartbeat:
+    period_min: 60
+    outputs: [S1, S3]
+    escalate_to_orchestrator: true
+    mode: TODO_DRIVEN
+  enabled: true
+  schedules: []
